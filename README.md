@@ -8,7 +8,7 @@ I'm Adnan Fadlilah Ramadhan — a builder from Jakarta, Indonesia. I build games
 A space-themed pet battle game: collect stars, hatch pets, battle, and trade.
 🔗 Play it: https://www.roblox.com/games/81722509490065/Snatch-a-Star
 
-### 🃏 Picardchain (Poke CardChain) — Pi Network card trading
+### 🃏 Pi Card Chain — Pi Network card trading
 Collect, trade, and open packs of NFT cards — all in Pi. Official entry for the Pi Next hackathon.
 🔗 Live app: https://poke-cardchain-mini-app.pages.dev
 🔗 Pi Browser: https://pokecardchainscu4612.pinet.com
